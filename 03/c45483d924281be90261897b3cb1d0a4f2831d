@@ -1,0 +1,26 @@
+doc/source/data/execution-configurations.md
+  h_37b1f3a49bf007 68-72
+python/ray/data/_internal/execution/operators/join.py
+  h_37b1f3a49bf007 147-151
+python/ray/data/_internal/logical/optimizers.py
+  h_37b1f3a49bf007 113-116
+python/ray/data/_internal/logical/rules/predicate_pushdown.py
+  h_37b1f3a49bf007 3,5,21,26,30,38-49,461-618
+python/ray/data/context.py
+  h_37b1f3a49bf007 746-750,1204
+python/ray/data/tests/test_join.py
+  h_37b1f3a49bf007 859-864,866,868-871,875,877-885,887-889,892-894,896-910,915-923,925-951,953-1002,1004-1108,1110-1123,1125-1153,1155-1159,1162-1168,1170-1174,1176-1190
+release/nightly_tests/dataset/join_predicate_benchmark.py
+  h_37b1f3a49bf007 1-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "03c45483d924281be90261897b3cb1d0a4f2831d",
+  "prompts": {},
+  "humans": {
+    "h_37b1f3a49bf007": {
+      "author": "will <zzchun8@gmail.com>"
+    }
+  }
+}
