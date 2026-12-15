@@ -1,0 +1,33 @@
+python/ray/dashboard/modules/job/job_process.py
+  s_b7a5015b1e0d93::t_04b4f86e2a0f65 107
+src/ray/core_worker/core_worker.h
+  s_b7a5015b1e0d93::t_04b4f86e2a0f65 314-317
+  s_b7a5015b1e0d93::t_ff0feefe88cc8c 318
+python/ray/includes/libcoreworker.pxd
+  s_b7a5015b1e0d93::t_04b4f86e2a0f65 425-427
+  s_b7a5015b1e0d93::t_79fb7b95d2a201 428
+python/ray/dashboard/modules/job/job_supervisor.py
+  s_b7a5015b1e0d93::t_04b4f86e2a0f65 332-334,343-346,470-472
+python/ray/dashboard/modules/job/tests/test_job_process.py
+  s_b7a5015b1e0d93::t_2b81aafdb8d846 247,250-251,338-339,357-384,485-488,491-496,498
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5c588197d583831113359b34fc2b5c2430d6f08e",
+  "prompts": {},
+  "sessions": {
+    "s_b7a5015b1e0d93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210d5-d8ae-79f0-921d-4eb22cb1792b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04b4f86e2a0f65": 5,
+    "t_2b81aafdb8d846": 5
+  }
+}
