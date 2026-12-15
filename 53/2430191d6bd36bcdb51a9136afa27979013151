@@ -1,0 +1,22 @@
+doc/source/data/working-with-text.md
+  h_37b1f3a49bf007 30-37
+python/ray/data/_internal/datasource_v2/formats/text/text_reader.py
+  h_37b1f3a49bf007 8,10,12-22,29-31,55-149,162-168,214,223-230,239,243-247,249-252,254-261,263-296,299,302,304-308,320-322,326,344,350,404-408,412
+python/ray/data/read_api.py
+  h_37b1f3a49bf007 2879-2887
+python/ray/data/tests/datasource/test_text.py
+  h_37b1f3a49bf007 1,4-5,8,37-402
+python/ray/data/tests/unit/test_text_reader.py
+  h_37b1f3a49bf007 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "532430191d6bd36bcdb51a9136afa27979013151",
+  "prompts": {},
+  "humans": {
+    "h_37b1f3a49bf007": {
+      "author": "will <zzchun8@gmail.com>"
+    }
+  }
+}
