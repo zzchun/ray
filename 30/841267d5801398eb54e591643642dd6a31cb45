@@ -1,0 +1,22 @@
+python/ray/data/_internal/datasource_v2/formats/csv/csv_datasource_v2.py
+  h_37b1f3a49bf007 83-85,120,123,146,169-171,204-208,212-213,216,268-269
+python/ray/data/_internal/datasource_v2/formats/csv/header_reader.py
+  h_37b1f3a49bf007 10,12,14,20,31-62,77,87-88,93,97-98,107-118
+python/ray/data/read_api.py
+  h_37b1f3a49bf007 2602-2607
+python/ray/data/tests/datasource/test_csv.py
+  h_37b1f3a49bf007 250-273
+python/ray/data/tests/unit/datasource_v2/test_csv_datasource_v2.py
+  h_37b1f3a49bf007 13,38-41,243,257-315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "30841267d5801398eb54e591643642dd6a31cb45",
+  "prompts": {},
+  "humans": {
+    "h_37b1f3a49bf007": {
+      "author": "will <zzchun8@gmail.com>"
+    }
+  }
+}
