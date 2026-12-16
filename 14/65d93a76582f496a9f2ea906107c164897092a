@@ -1,0 +1,50 @@
+python/ray/data/_internal/datasource_v2/formats/lance/lance_datasource_v2.py
+  s_93ea89c3fe2155::t_789266508b921e 9,41,55-56,208
+  s_93ea89c3fe2155::t_462ab9a97d13cd 6,10-20,53-54,57-207,209-230
+  s_93ea89c3fe2155::t_35a6f0bd7580d1 3-5
+  s_93ea89c3fe2155::t_91c9fe2220cb79 7-8
+  s_93ea89c3fe2155::t_a3818177e1f7bc 21-23,38-40
+  s_93ea89c3fe2155::t_87e9aa8dea885a 42-44,50-52
+  s_93ea89c3fe2155::t_ec2742ea6cd682 231-233
+python/ray/data/_internal/datasource_v2/formats/lance/lance_file_indexer.py
+  s_93ea89c3fe2155::t_789266508b921e 32-34,53-69,77,105
+  s_93ea89c3fe2155::t_462ab9a97d13cd 44,51,72-76,82-83,107-207
+  s_93ea89c3fe2155::t_c2022e3cbf11a3 29-31
+  s_93ea89c3fe2155::t_b8c710e3308433 35-37,41-43
+  s_93ea89c3fe2155::t_0ef46453923827 45-50
+  s_93ea89c3fe2155::t_9f8d594e512768 52
+  s_93ea89c3fe2155::t_eec8c67fcb8363 70-71
+  s_93ea89c3fe2155::t_ecf71d2e5c0f6c 78-81
+  s_93ea89c3fe2155::t_33334cb5192eb1 84-86,102-104
+  s_93ea89c3fe2155::t_fce7c9251b0b39 106
+python/ray/data/tests/datasource/test_lance_v2.py
+  s_93ea89c3fe2155::t_789266508b921e 5,170,177,183-187,189,192-193,295-296,302,345,348
+  s_93ea89c3fe2155::t_462ab9a97d13cd 3-4,6,16,54,80-90,94,116-117,119,188,190-191,195-294,297-301,303-344,346-347,349-368
+  s_93ea89c3fe2155::t_8c03ac3c8c58f7 1-2,7-15,17-37,39-48,55-79,91-93,95-103,105-115,118,120-140,142-167
+  s_93ea89c3fe2155::t_279a70af022851 38,49-53,104,141,168-169,171-176,178-182,194
+python/ray/data/BUILD.bazel
+  s_93ea89c3fe2155::t_22b3dd43fae422 2592-2605
+python/ray/data/_internal/datasource_v2/formats/lance/__init__.py
+  s_93ea89c3fe2155::t_b49cfa398eb15e 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1465d93a76582f496a9f2ea906107c164897092a",
+  "prompts": {},
+  "sessions": {
+    "s_93ea89c3fe2155": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f87-a24a-7bc3-a99a-d4c41559d5c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_462ab9a97d13cd": 31,
+    "t_789266508b921e": 31,
+    "t_8c03ac3c8c58f7": 27
+  }
+}
