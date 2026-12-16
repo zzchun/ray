@@ -1,0 +1,55 @@
+python/ray/data/_internal/logical/rules/projection_pushdown.py
+  s_93ea89c3fe2155::t_7928648e967477 4,547-555,558
+python/ray/data/tests/test_checkpoint.py
+  s_93ea89c3fe2155::t_d0795d605b0d03 3076-3216
+  s_93ea89c3fe2155::t_a621c5dee3f3fe 3217-3258
+python/ray/data/_internal/datasource_v2/common/file_reader.py
+  s_93ea89c3fe2155::t_a621c5dee3f3fe 85
+python/ray/data/_internal/planner/checkpoint/plan_read_op.py
+  s_93ea89c3fe2155::t_86b0223b5ddd9b 68
+  s_93ea89c3fe2155::t_7928648e967477 1,17,51-65,75,87-89,91-98,100,151,153,170-173,178-180,182-184
+python/ray/data/_internal/logical/operators/read_operator.py
+  s_93ea89c3fe2155::t_7928648e967477 4,274-276
+  s_93ea89c3fe2155::t_86b0223b5ddd9b 450-452
+python/ray/data/tests/datasource/test_delta_v2.py
+  s_93ea89c3fe2155::t_86b0223b5ddd9b 141-151
+python/ray/data/_internal/datasource_v2/common/arrow_file_scanner.py
+  s_93ea89c3fe2155::t_7928648e967477 97
+python/ray/data/_internal/planner/checkpoint/plan_read_files_op.py
+  s_93ea89c3fe2155::t_515233cf82fc70 1,3-10,12,14-16,18-20,23-24,28-100,102-103,108,110-111
+python/ray/data/_internal/planner/planner.py
+  s_93ea89c3fe2155::t_d0795d605b0d03 66-68
+  s_93ea89c3fe2155::t_515233cf82fc70 362-363,406-408,412
+python/ray/data/_internal/planner/plan_expression/expression_evaluator.py
+  s_93ea89c3fe2155::t_7928648e967477 984-989
+python/ray/data/read_api.py
+  s_93ea89c3fe2155::t_7928648e967477 519,2103
+  s_93ea89c3fe2155::t_86b0223b5ddd9b 568-570,776-780,787
+python/ray/data/_internal/logical/operators/map_operator.py
+  s_93ea89c3fe2155::t_7928648e967477 660-669
+python/ray/data/_internal/datasource_v2/formats/parquet/parquet_file_reader.py
+  s_93ea89c3fe2155::t_6bb94e7ab93633 560-563,836-837
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "067e7f0493dd0d2f302719ed0660a1e54342307f",
+  "prompts": {},
+  "sessions": {
+    "s_93ea89c3fe2155": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f87-a24a-7bc3-a99a-d4c41559d5c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_515233cf82fc70": 32,
+    "t_7928648e967477": 32,
+    "t_86b0223b5ddd9b": 32,
+    "t_a621c5dee3f3fe": 32,
+    "t_d0795d605b0d03": 32
+  }
+}
