@@ -1,0 +1,43 @@
+python/ray/data/_internal/logical/operators/map_operator.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 36,663-664,666
+python/ray/data/_internal/logical/rules/pushdown_min_max_files.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 58-59
+python/ray/data/_internal/planner/checkpoint/plan_read_files_op.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 10,12,30-45,48,50,80
+python/ray/data/_internal/planner/plan_expression/expression_evaluator.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 33,985-988
+python/ray/data/_internal/logical/operators/read_operator.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 277-278
+python/ray/data/tests/test_checkpoint.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 3006-3059,3131,3162,3186,3204,3215,3234,3245-3258,3270,3293
+python/ray/data/expressions.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 2310-2327
+python/ray/data/_internal/datasource_v2/formats/parquet/parquet_scanner.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 85-88
+  s_93ea89c3fe2155::t_a8a7a2b0654aac 84
+python/ray/data/tests/datasource/test_delta_v2.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 152-174
+python/ray/data/_internal/datasource_v2/interfaces/pushdown.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 188-202
+python/ray/data/tests/test_projection_fusion.py
+  s_93ea89c3fe2155::t_96e4988612b3f1 36-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "522e20aad9cf29230338a8ceda5e671444e3aa79",
+  "prompts": {},
+  "sessions": {
+    "s_93ea89c3fe2155": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f87-a24a-7bc3-a99a-d4c41559d5c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_96e4988612b3f1": 41
+  }
+}
