@@ -1,0 +1,41 @@
+python/ray/data/_internal/datasource_v2/common/arrow_file_scanner.py
+  s_776339edcf1dae::t_f1140a7b0f83da 97
+python/ray/data/_internal/datasource_v2/common/file_reader.py
+  s_776339edcf1dae::t_b3bc7342118e1e 85
+python/ray/data/_internal/datasource_v2/formats/parquet/parquet_file_reader.py
+  s_776339edcf1dae::t_5cd24462a9b82d 560-563,836-837
+python/ray/data/_internal/logical/operators/map_operator.py
+  s_776339edcf1dae::t_cdb1ef21e2e88b 660-669
+python/ray/data/_internal/logical/operators/read_operator.py
+  s_776339edcf1dae::t_e5389224dd4d94 4,274-276,450-452
+python/ray/data/_internal/logical/rules/projection_pushdown.py
+  s_776339edcf1dae::t_780b3aa304fccb 4,547-555,558
+python/ray/data/_internal/planner/checkpoint/plan_read_files_op.py
+  s_776339edcf1dae::t_e59560bf7e84b0 1,3-10,12,14-16,18-20,23-24,28-100,102-103,108,110-111
+python/ray/data/_internal/planner/checkpoint/plan_read_op.py
+  s_776339edcf1dae::t_f61d42483ddd85 1,17,51-65,68,75,87-89,91-98,100,151,153,170-173,178-180,182-184
+python/ray/data/_internal/planner/plan_expression/expression_evaluator.py
+  s_776339edcf1dae::t_569be32be39cbf 984-989
+python/ray/data/_internal/planner/planner.py
+  s_776339edcf1dae::t_e2bc73d8069290 66-68,362-363,406-408,412
+python/ray/data/tests/datasource/test_delta_v2.py
+  s_776339edcf1dae::t_3cc8db9bd9faff 141-151
+python/ray/data/tests/test_checkpoint.py
+  s_776339edcf1dae::t_94af52bcdb02b7 3076-3258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9b0e1b6d0748e60885ac3f77e0de12ad0c025b19",
+  "prompts": {},
+  "sessions": {
+    "s_776339edcf1dae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ae6-8a19-7682-b6be-7e9c2e570417",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  }
+}
