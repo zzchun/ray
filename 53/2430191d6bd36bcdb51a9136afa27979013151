@@ -20,15 +20,6 @@ python/ray/data/tests/unit/test_text_reader.py
     }
   },
   "trace_turns": {
-    "t_11de35a59ae512": 24,
-    "t_1a8da08b531de6": 26,
-    "t_83617dd601cb04": 35,
-    "t_8fd3603a40443e": 24,
-    "t_98ef0d23c630a4": 36,
-    "t_ba08e6f9b0c4c1": 26,
-    "t_ce6723899a5a13": 24,
-    "t_e19a9c291fd497": 24,
-    "t_f4175514404fa4": 34,
-    "t_ffd3cd0f620d54": 37
+    "t_b5b49b440d5b7a": 39
   }
 }
