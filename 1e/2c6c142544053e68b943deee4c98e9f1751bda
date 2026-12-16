@@ -1,0 +1,39 @@
+python/ray/data/_internal/datasource_v2/formats/lance/lance_file_indexer.py
+  s_93ea89c3fe2155::t_166f7b78c6e715 52,102-113,120
+  s_93ea89c3fe2155::t_0f78cfee6e144b 185
+python/ray/data/_internal/datasource_v2/formats/lance/lance_datasource_v2.py
+  s_93ea89c3fe2155::t_44fccf7e265996 157,166-169
+  s_93ea89c3fe2155::t_166f7b78c6e715 1,4-5,7,14-15,28-31,38-42,48-51,101-103,106,124-128,146-156,158-165,170-179,182-190,196,199-228,243,245-253,262-267
+  s_93ea89c3fe2155::t_315a5022d704b5 180-181
+python/ray/data/tests/datasource/test_lance_v2.py
+  s_93ea89c3fe2155::t_10ef4be653f90a 421-425,515-517
+  s_93ea89c3fe2155::t_e1c07cbd41d118 562
+  s_93ea89c3fe2155::t_4b11e8f2088b72 19-24,56-63,383-388,394-407,409,412-420,426,430-444,446,448-450,454-465,467-475,477-478,480-487,489-495,497-512,514,518-528,531-561,563-582,584,587,589-590,594,601
+  s_93ea89c3fe2155::t_44fccf7e265996 476,488
+  s_93ea89c3fe2155::t_62df5b49656c4a 1,15,389-393,408,410-411,427-429,445,447,451-453,466,479,496,513,529-530,583,585-586,588,591-593,595-600,602-614
+python/ray/data/context.py
+  s_93ea89c3fe2155::t_675af57626ea36 842
+python/ray/data/read_api.py
+  s_93ea89c3fe2155::t_d26246bae34d19 6558-6568,6577-6581,6648-6697
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1e2c6c142544053e68b943deee4c98e9f1751bda",
+  "prompts": {},
+  "sessions": {
+    "s_93ea89c3fe2155": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f87-a24a-7bc3-a99a-d4c41559d5c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10ef4be653f90a": 32,
+    "t_44fccf7e265996": 32,
+    "t_e1c07cbd41d118": 32
+  }
+}
