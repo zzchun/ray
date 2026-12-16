@@ -1,0 +1,26 @@
+python/ray/data/_internal/datasource_v2/formats/lance/lance_datasource_v2.py
+  s_93ea89c3fe2155::t_3198bb911423b6 22,165,177,190,205-208
+python/ray/data/tests/datasource/test_lance_v2.py
+  s_93ea89c3fe2155::t_3198bb911423b6 738-749,814-827,860-864
+python/ray/data/_internal/datasource_v2/formats/lance/lance_predicate.py
+  s_93ea89c3fe2155::t_3198bb911423b6 19,34,57-64,108,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1a39028142408d3bf5a3070a94a3aeda6567bd8c",
+  "prompts": {},
+  "sessions": {
+    "s_93ea89c3fe2155": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f87-a24a-7bc3-a99a-d4c41559d5c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3198bb911423b6": 44
+  }
+}
