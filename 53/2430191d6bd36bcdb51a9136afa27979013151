@@ -20,6 +20,8 @@ python/ray/data/tests/unit/test_text_reader.py
     }
   },
   "trace_turns": {
-    "t_b5b49b440d5b7a": 39
+    "t_7bd8513ef89ec9": 42,
+    "t_9784d096f25010": 40,
+    "t_98f29e15d5c637": 41
   }
 }
