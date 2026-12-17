@@ -1,0 +1,22 @@
+python/ray/data/_internal/logical/rules/predicate_pushdown.py
+  s_28e0825871e89d::t_b0cb31f26cdf2f 3,5,21,26,30,38-46,52-54,475-631
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8ae1c4ee14a03f9a57e122c82985c62d3570e927",
+  "prompts": {},
+  "sessions": {
+    "s_28e0825871e89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21aff-f687-76d1-b837-bf987a523a24",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b0cb31f26cdf2f": 11
+  }
+}
