@@ -1,0 +1,34 @@
+python/ray/data/tests/unit/test_null_rejection.py
+  s_28e0825871e89d::t_ac49311038280c 6,39-42,44-48
+  s_28e0825871e89d::t_59fb762f11de4f 43
+  s_28e0825871e89d::t_975290308b6ced 1-5,7-38,49,52,55-80
+  s_28e0825871e89d::t_851cd8f69e206c 50-51,53-54
+python/ray/data/_internal/planner/plan_expression/expression_visitors.py
+  s_28e0825871e89d::t_3c8c7d6c56b2f8 3-4,160-199,201-202,207-208,210-211,213-249
+  s_28e0825871e89d::t_d07b6fd5f52ca9 203-206,209
+  s_28e0825871e89d::t_11bd6557caf143 200,212,250-251
+python/ray/data/expressions.py
+  s_28e0825871e89d::t_3c8c7d6c56b2f8 14,563-581,583-585
+  s_28e0825871e89d::t_71ee43ab85a820 582,586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "947689090d4472203db9304b7660226889943dd6",
+  "prompts": {},
+  "sessions": {
+    "s_28e0825871e89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21aff-f687-76d1-b837-bf987a523a24",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_59fb762f11de4f": 11,
+    "t_851cd8f69e206c": 11,
+    "t_ac49311038280c": 11
+  }
+}
