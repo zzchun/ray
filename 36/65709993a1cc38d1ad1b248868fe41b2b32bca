@@ -1,0 +1,41 @@
+python/ray/data/tests/test_materialize_empty_schema.py
+  s_28e0825871e89d::t_1f2a0ed3f9973f 1-21
+python/ray/data/_internal/planner/plan_udf_map_op.py
+  s_28e0825871e89d::t_982b27689e683e 56-58,257-279,295-303,309
+python/ray/data/tests/test_join.py
+  s_28e0825871e89d::t_982b27689e683e 2583-2595
+python/ray/data/_internal/logical/operators/input_data_operator.py
+  s_28e0825871e89d::t_982b27689e683e 8,23,61-64
+python/ray/data/_internal/logical/operators/read_operator.py
+  s_28e0825871e89d::t_982b27689e683e 14,419-425
+python/ray/data/tests/unit/test_input_data_schema.py
+  s_28e0825871e89d::t_982b27689e683e 1-16
+python/ray/data/dataset.py
+  s_28e0825871e89d::t_982b27689e683e 2195-2199,8099-8100,8149-8159
+python/ray/data/_internal/datasource_v2/common/arrow_file_scanner.py
+  s_28e0825871e89d::t_982b27689e683e 117-120,130-135
+python/ray/data/tests/unit/test_filter_input_schema.py
+  s_28e0825871e89d::t_982b27689e683e 1-32
+python/ray/data/tests/unit/datasource_v2/test_filter_pushdown_barriers.py
+  s_28e0825871e89d::t_982b27689e683e 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3665709993a1cc38d1ad1b248868fe41b2b32bca",
+  "prompts": {},
+  "sessions": {
+    "s_28e0825871e89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21aff-f687-76d1-b837-bf987a523a24",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_1f2a0ed3f9973f": 14,
+    "t_982b27689e683e": 14
+  }
+}
