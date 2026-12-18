@@ -35,6 +35,8 @@ python/ray/data/tests/test_join.py
     }
   },
   "trace_turns": {
-    "t_982b27689e683e": 14
+    "t_163674f4dbbd45": 14,
+    "t_982b27689e683e": 14,
+    "t_b7b43faab4ebb5": 14
   }
 }
