@@ -1,0 +1,40 @@
+python/ray/data/_internal/planner/plan_udf_map_op.py
+  s_28e0825871e89d::t_347a1756d1fdbb 31,258-269,273-275,278-287,289-291,293,295-299,322,324-326,332
+  s_28e0825871e89d::t_9eb85b1ac6d823 323
+python/ray/data/_internal/datasource_v2/common/arrow_file_scanner.py
+  s_28e0825871e89d::t_347a1756d1fdbb 118-119,130-131,134
+python/ray/data/tests/unit/test_input_data_schema.py
+  s_28e0825871e89d::t_347a1756d1fdbb 2,18-23
+python/ray/data/tests/unit/test_filter_input_schema.py
+  s_28e0825871e89d::t_4f6b1270910482 98
+  s_28e0825871e89d::t_347a1756d1fdbb 1,9,31-97,99-100,105-110
+python/ray/data/tests/unit/test_null_rejection.py
+  s_28e0825871e89d::t_933506b6806867 137-142
+python/ray/data/tests/test_consumption.py
+  s_28e0825871e89d::t_347a1756d1fdbb 9,25,303-316
+  s_28e0825871e89d::t_fbd6c0630be588 317-318
+python/ray/data/tests/unit/datasource_v2/test_filter_pushdown_barriers.py
+  s_28e0825871e89d::t_347a1756d1fdbb 21-24,38-53,70-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "bbfccedc47397277fe47ef8faeafebf15e22472b",
+  "prompts": {},
+  "sessions": {
+    "s_28e0825871e89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21aff-f687-76d1-b837-bf987a523a24",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_347a1756d1fdbb": 19,
+    "t_4f6b1270910482": 19,
+    "t_933506b6806867": 19,
+    "t_9eb85b1ac6d823": 19
+  }
+}

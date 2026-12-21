@@ -1,0 +1,25 @@
+python/ray/data/tests/test_streaming_executor.py
+  s_981d07af85e005::t_df02657486495b 1991-1993,1995,1997
+python/ray/data/tests/test_streaming_executor_errored_blocks.py
+  s_981d07af85e005::t_546b9bb1f5ad00 9-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ef78ac7567c6819176ba513cf91cfe8cc5d4eecc",
+  "prompts": {},
+  "sessions": {
+    "s_981d07af85e005": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e05-7bce-77a1-9073-5334f5aba667",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_546b9bb1f5ad00": 23,
+    "t_df02657486495b": 23
+  }
+}
