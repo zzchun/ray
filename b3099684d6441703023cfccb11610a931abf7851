@@ -1,0 +1,25 @@
+python/ray/data/tests/unit/test_outer_join_simplification.py
+  s_28e0825871e89d::t_1a32a722b719a7 1-2,51-179
+  s_28e0825871e89d::t_b5b2d3c03d816f 9,11-17,23
+  s_28e0825871e89d::t_d789513f2c6c50 3-8,10,18-22,24-50,180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b3099684d6441703023cfccb11610a931abf7851",
+  "prompts": {},
+  "sessions": {
+    "s_28e0825871e89d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21aff-f687-76d1-b837-bf987a523a24",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1a32a722b719a7": 15,
+    "t_b5b2d3c03d816f": 15
+  }
+}
