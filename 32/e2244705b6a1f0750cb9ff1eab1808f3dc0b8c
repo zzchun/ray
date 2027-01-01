@@ -1,0 +1,36 @@
+src/ray/raylet/scheduling/tests/local_lease_manager_test.cc
+  s_4ce74f0fb6aa1c::t_7d579ae50f87b5 374-395,399,421-478
+  s_4ce74f0fb6aa1c::t_1c3db924b48349 479
+src/ray/raylet/scheduling/local_lease_manager.cc
+  s_4ce74f0fb6aa1c::t_b9bcd233ce7ba9 905,919-921
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "32e2244705b6a1f0750cb9ff1eab1808f3dc0b8c",
+  "prompts": {},
+  "sessions": {
+    "s_4ce74f0fb6aa1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6f3-797d-75f2-b733-53d098bed5c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0502452479a4d2": 2,
+    "t_1322c44f23e6e3": 2,
+    "t_2bdf69ed555115": 2,
+    "t_3a76ab5d724cb0": 2,
+    "t_6cd4e37497e0b6": 2,
+    "t_7d579ae50f87b5": 3,
+    "t_94052d16aee219": 2,
+    "t_97d969349e18f5": 3,
+    "t_ad1fe60d10029e": 2,
+    "t_b9bcd233ce7ba9": 3,
+    "t_d840566b972a86": 3,
+    "t_fe7df3f5376a9b": 2
+  }
+}

@@ -1,0 +1,39 @@
+python/ray/data/tests/test_filter.py
+  s_89c5e62ff501c6::t_ca8e4fb83c60db 11-21
+python/ray/data/tests/unit/test_filter_input_schema.py
+  s_89c5e62ff501c6::t_1833394a801064 8,13,131,133,152-170
+python/ray/data/tests/test_consumption.py
+  s_89c5e62ff501c6::t_ca8e4fb83c60db 303-307
+python/ray/data/_internal/planner/plan_udf_map_op.py
+  s_89c5e62ff501c6::t_c89742c0f5f61e 261,264-273,276-280,322-324,341,378
+python/ray/data/_internal/logical/interfaces/logical_operator.py
+  s_89c5e62ff501c6::t_c89742c0f5f61e 129-138
+python/ray/data/dataset.py
+  s_89c5e62ff501c6::t_8686a03bd5fd1c 2197-2204
+  s_89c5e62ff501c6::t_c89742c0f5f61e 8170
+python/ray/data/tests/test_join.py
+  s_89c5e62ff501c6::t_ca8e4fb83c60db 2785-2812
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "03c0a8957fb3eef072af61f7b35d0b45d84a78ec",
+  "prompts": {},
+  "sessions": {
+    "s_89c5e62ff501c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28998-d716-7301-b0ed-366636bea779",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1833394a801064": 21,
+    "t_8686a03bd5fd1c": 21,
+    "t_8ef28ea39ee9e5": 21,
+    "t_c89742c0f5f61e": 21,
+    "t_ca8e4fb83c60db": 21
+  }
+}

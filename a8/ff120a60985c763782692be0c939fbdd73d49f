@@ -1,0 +1,70 @@
+python/ray/data/tests/unit/test_input_data_schema.py
+  s_89c5e62ff501c6::t_b65569926206c0 13-14,19-20,33
+  s_89c5e62ff501c6::t_474d51a2ed5513 29-30
+  s_89c5e62ff501c6::t_dbde79619b5b6d 6-12,15-18,21-28,31-32,34-35
+python/ray/data/dataset.py
+  s_89c5e62ff501c6::t_c3561fbfd04d0a 8116-8118
+  s_89c5e62ff501c6::t_b65569926206c0 2200,2202-2205
+python/ray/data/tests/unit/datasource_v2/test_filter_pushdown_barriers.py
+  s_89c5e62ff501c6::t_dbde79619b5b6d 9-12,18,22,30-31,42-61
+  s_77149ead17eb24::t_91501b6041cdc0 62-63
+python/ray/data/tests/datasource/test_iceberg.py
+  s_89c5e62ff501c6::t_bb9d9fd6abdf19 4254-4271
+python/ray/data/_internal/planner/plan_udf_map_op.py
+  s_89c5e62ff501c6::t_c3561fbfd04d0a 314-315
+python/ray/data/_internal/logical/operators/read_operator.py
+  s_89c5e62ff501c6::t_c3561fbfd04d0a 455-457
+python/ray/data/tests/unit/datasource_v2/test_derive_list_files_pushdown.py
+  s_89c5e62ff501c6::t_2d1be89d0b107e 438
+  s_89c5e62ff501c6::t_b65569926206c0 394-397,399-400,402-403,405-410,412-413,428-430
+  s_89c5e62ff501c6::t_c3561fbfd04d0a 398,401,431-437,439-442
+  s_89c5e62ff501c6::t_d2d80ca82ce94c 443-444
+python/ray/data/tests/unit/test_filter_input_schema.py
+  s_89c5e62ff501c6::t_dbde79619b5b6d 31-47
+python/ray/data/_internal/logical/interfaces/logical_operator.py
+  s_89c5e62ff501c6::t_c3561fbfd04d0a 135-137
+python/ray/data/_internal/datasource_v2/common/arrow_file_scanner.py
+  s_89c5e62ff501c6::t_c3561fbfd04d0a 117,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a8ff120a60985c763782692be0c939fbdd73d49f",
+  "prompts": {},
+  "sessions": {
+    "s_77149ead17eb24": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210d5-700a-7eb1-b66b-ab29efb256e0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    },
+    "s_89c5e62ff501c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28998-d716-7301-b0ed-366636bea779",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_072bdc3e76cfce": 25,
+    "t_2d1be89d0b107e": 23,
+    "t_30144c59705caa": 25,
+    "t_3bd8ab298f6193": 25,
+    "t_474d51a2ed5513": 23,
+    "t_74607bb8d4894c": 25,
+    "t_784de46548ce91": 25,
+    "t_9ad9c898e6355e": 25,
+    "t_b1b93c98cf6664": 25,
+    "t_b65569926206c0": 23,
+    "t_bb9d9fd6abdf19": 23,
+    "t_c3561fbfd04d0a": 23,
+    "t_cb641777e23f3c": 25,
+    "t_dbde79619b5b6d": 23,
+    "t_efeae23e0621e1": 25,
+    "t_f0b1bbb87d936e": 25
+  }
+}

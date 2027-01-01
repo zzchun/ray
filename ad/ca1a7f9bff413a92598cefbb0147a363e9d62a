@@ -1,0 +1,35 @@
+python/ray/data/_internal/datasource_v2/common/pushdown_utils.py
+  s_89c5e62ff501c6::t_efeae23e0621e1 2,242-262
+  s_89c5e62ff501c6::t_784de46548ce91 24
+python/ray/data/tests/unit/test_join_predicate_derivation.py
+  s_89c5e62ff501c6::t_f0b1bbb87d936e 10,61-67,69-78
+  s_89c5e62ff501c6::t_74607bb8d4894c 5,68
+python/ray/data/_internal/logical/rules/predicate_pushdown.py
+  s_89c5e62ff501c6::t_efeae23e0621e1 3,9,392-393,397-400,475-478,481-483
+  s_89c5e62ff501c6::t_784de46548ce91 18,390-391,394-396,401,474,479-480,486,503,506-508
+  s_89c5e62ff501c6::t_cb641777e23f3c 484-485,487-493
+  s_89c5e62ff501c6::t_bc4d29a76ba4a7 494,509
+python/ray/data/tests/test_join.py
+  s_89c5e62ff501c6::t_b1b93c98cf6664 1133-1150,1176-1178
+  s_89c5e62ff501c6::t_30144c59705caa 1151-1153,1157-1158,1160-1164,1170,1179-1180
+  s_89c5e62ff501c6::t_3bd8ab298f6193 1154-1156,1159,1165-1169,1171-1175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "adca1a7f9bff413a92598cefbb0147a363e9d62a",
+  "prompts": {},
+  "sessions": {
+    "s_89c5e62ff501c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28998-d716-7301-b0ed-366636bea779",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b58906696a0a0c": 26
+  }
+}

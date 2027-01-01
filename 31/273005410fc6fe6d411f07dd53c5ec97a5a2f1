@@ -1,0 +1,23 @@
+python/ray/data/tests/datasource/test_delta_v2.py
+  s_89c5e62ff501c6::t_67589f11426de7 696-710
+python/ray/data/tests/datasource/test_iceberg.py
+  s_89c5e62ff501c6::t_a0609876b5b302 4255
+python/ray/data/tests/unit/test_filter_input_schema.py
+  s_89c5e62ff501c6::t_ecbf61d9e1adb2 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "31273005410fc6fe6d411f07dd53c5ec97a5a2f1",
+  "prompts": {},
+  "sessions": {
+    "s_89c5e62ff501c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28998-d716-7301-b0ed-366636bea779",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "will <zzchun8@gmail.com>"
+    }
+  }
+}
